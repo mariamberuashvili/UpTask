@@ -1,0 +1,19 @@
+{
+  "name": "up_task",
+  "version": "1.0.0",
+  "description": "pagina up_task",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "gulp"
+  },
+  "author": "Mariam Beruashvili",
+  "license": "ISC",
+  "keywords": [],
+  "devDependencies": {
+    "gulp": "^5.0.1",
+    "gulp-sass": "^6.0.1",
+    "gulp-terser": "^2.1.0",
+    "sass": "^1.94.0"
+  }
+}

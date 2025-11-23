@@ -1,0 +1,63 @@
+# -----------------------
+# Archivos de entorno
+# -----------------------
+.env
+.env.local
+.env.production
+.env.*.backup
+
+# -----------------------
+# Archivos de sistema
+# -----------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# -----------------------
+# Composer (PHP)
+# -----------------------
+vendor/
+composer.lock
+
+# -----------------------
+# Node / Gulp / NPM
+# -----------------------
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# -----------------------
+# Archivos de build / output
+# -----------------------
+public/build/
+*.map
+
+# -----------------------
+# IDEs y editores
+# -----------------------
+.vscode/
+.idea/
+
+# -----------------------
+# Carpeta de backups o temporales
+# -----------------------
+*.bak
+*.tmp
+
+# -----------------------
+# Base de datos local / SQLite
+# -----------------------
+*.sqlite
+*.db
+
+# -----------------------
+# Logs
+# -----------------------
+*.log
+
+# -----------------------
+# Cache / sesiones / uploads temporales
+# -----------------------
+/tmp/
+/cache/
+/sessions/
